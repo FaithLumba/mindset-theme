@@ -1,6 +1,15 @@
 {
 	"$schema": "https://schemas.wp.org/wp/6.9/theme.json",
 	"version": 3,
+	"customTemplates": [
+		{
+			"name": "full-width-page",
+			"postTypes": [
+				"page"
+			],
+			"title": "Page with No Sidebar"
+		}
+	],
 	"settings": {
 		"appearanceTools": true,
 		"color": {
@@ -171,18 +180,15 @@
 			},
 			"core/pullquote": {
 				"elements": {
-					"cite":{
+					"cite": {
 						"typography": {
 							"fontSize": "var(--wp--preset--font-size--medium)"
 						}
 					}
 				},
-				
 				"spacing": {
 					"padding": {
 						"bottom": "var(--wp--preset--spacing--50)",
-						"left": "0",
-						"right": "0",
 						"top": "var(--wp--preset--spacing--50)"
 					}
 				},
