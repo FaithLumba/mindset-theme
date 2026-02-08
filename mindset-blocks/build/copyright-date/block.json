@@ -9,7 +9,24 @@
   "description": "Custom blocks for the Mindset site.",
   "example": {},
   "supports": {
-    "html": false
+    "html": false,
+    "align": [
+      "left",
+      "center",
+      "right"
+    ],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    },
+    "color": {
+      "text": true,
+      "background": true
+    }
   },
   "attributes": {
     "startingYear": {
